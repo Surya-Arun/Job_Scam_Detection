@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Scam Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Job Scam Detection System</h2>
+
+        <form action="/predict" method="post" enctype="multipart/form-data">
+
+            <p><b>Paste Job Description:</b></p>
+            <textarea name="description" rows="7"
+                      placeholder="Paste job description here..."></textarea>
+
+            <p class="note">OR</p>
+
+            <p><b>Upload Job Poster / Screenshot:</b></p>
+            <input type="file" name="job_image" accept="image/*">
+
+            <button type="submit">Check Job</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

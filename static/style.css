@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1c2b6b, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass-style card */
+.container, .result-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px;
+    width: 90%;
+    max-width: 550px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease;
+    border:5px solid rgb(135, 6, 53);
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2d2d2d;
+}
+
+h3 {
+    margin-top: 15px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #27395f;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+textarea:focus {
+    border-color: #667eea;
+}
+
+/* File input */
+input[type="file"] {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Result page */
+.probability {
+    margin-top: 10px;
+    color: #444;
+}
+
+/* Back link */
+a {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    background: #22c55e;
+    color: white;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+a:hover {
+    background: #16a34a;
+}
+
+/* Small text */
+.note {
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
